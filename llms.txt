@@ -1,0 +1,16 @@
+# Secure Password Vault (Web)
+
+> Streamlit-based password generator and SQLite credential storage web app by Jaspreet Bhatia.
+
+## Features
+- Generate customizable random passwords mixing letters, numbers, and symbols.
+- Register and authenticate vault accounts backed by SQLite (`database.db`).
+- Store and verify credentials inside the web interface.
+
+## Static Metadata Routes (Streamlit `enableStaticServing`)
+- `/app/static/sitemap.xml` & `/sitemap.xml`
+- `/app/static/llms.txt` & `/llms.txt`
+- `/app/static/og.html` (Open Graph discovery metadata for crawlers)
+
+## Related Version
+- Terminal CLI counterpart located in `secure-password-vault/cli` (`secure-password-vault-cli`).
