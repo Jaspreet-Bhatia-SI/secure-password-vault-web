@@ -9,5 +9,5 @@ Streamlit web application for generating customizable random passwords and stori
 ## Run Locally
 ```bash
 pip install -r requirements.txt
-streamlit run secure-pass.py
+streamlit run app.py
 ```
